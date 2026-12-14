@@ -7,3 +7,6 @@ dist
 # 로컬 전용: 디자인 시안·개발 도구 설정
 design/
 .claude/
+
+# Apps Script CLI 설정(스크립트 ID)
+.clasp.json
