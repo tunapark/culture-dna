@@ -1,0 +1,37 @@
+{
+  "axes": [
+    {
+      "id": "act",
+      "pos": { "letter": "D", "label": "직접파", "desc": "아는 건 결국 해봐야 직성이 풀린다. 줄 서고, 사 보고, 가 본다." },
+      "neg": { "letter": "W", "label": "관전파", "desc": "알고는 있다. 다만 구경하는 게 제일 재밌다. 리뷰와 쇼츠가 나의 체험관." },
+      "tieBreak": "neg"
+    },
+    {
+      "id": "vibe",
+      "pos": { "letter": "Y", "label": "호감파", "desc": "일단 좋게 본다. 유행엔 다 이유가 있겠지. 처음 보는 것도 궁금하다." },
+      "neg": { "letter": "Q", "label": "검수파", "desc": "납득돼야 좋아한다. 유행이라는 이유만으론 통과 도장을 찍지 않는다." },
+      "tieBreak": "pos"
+    },
+    {
+      "id": "range",
+      "pos": { "letter": "O", "label": "뷔페파", "desc": "영화도 밈도 디저트도 조금씩. 관심 지도가 고르게 퍼져 있다." },
+      "neg": { "letter": "M", "label": "한우물파", "desc": "관심 있는 한두 분야에 에너지를 몰빵한다. 나머지는 배경음악." },
+      "tieBreak": "pos"
+    },
+    {
+      "id": "path",
+      "pos": { "letter": "L", "label": "광장파", "desc": "다 같이 아는 그거, 다 같이 즐기는 게 좋다. 천만 영화는 천만 명이랑 봐야 맛." },
+      "neg": { "letter": "A", "label": "골목파", "desc": "남들 잘 모르는 쪽으로 자꾸 발이 간다. 유행 전부터 알던 게 꽤 있다." },
+      "tieBreak": "pos"
+    }
+  ],
+  "itemWeight": 0.65,
+  "prior": 2,
+  "borderline": 6,
+  "calibration": {
+    "act": { "center": 0.45, "spread": 0.35, "fullAt": 10 },
+    "vibe": { "center": 0.55, "spread": 0.3, "fullAt": 12 },
+    "range": { "center": 0.54, "spread": 0.18, "fullAt": 8 },
+    "path": { "center": 0.68, "spread": 0.3, "fullAt": 6 }
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "t_wangsa": {
+    "url": "https://image.tmdb.org/t/p/w500/kkJB3SeUJp7Y0IXXLkv5QZHJGkH.jpg",
+    "credit": "공식 포스터 · 쇼박스 (TMDB)",
+    "source": "https://www.themoviedb.org/movie/1321179",
+    "fit": "contain"
+  },
+  "t_chamgyo": {
+    "url": "https://image.tmdb.org/t/p/w500/44iAuz8HkEDCOxjBmF4oogaXjnI.jpg",
+    "credit": "공식 포스터 · 넷플릭스 (TMDB)",
+    "source": "https://www.themoviedb.org/tv/276161",
+    "fit": "contain"
+  },
+  "t_heukbaek": {
+    "url": "https://t1.daumcdn.net/news/202511/18/starnews/20251118092540211nobi.jpg",
+    "credit": "시즌2 메인 포스터 · 넷플릭스",
+    "source": "https://v.daum.net/v/20251118092538960",
+    "fit": "contain"
+  },
+  "t_chiikawa": {
+    "url": "https://t1.daumcdn.net/news/202609/17/yonhap/20260917171952638kxzp.jpg",
+    "credit": "국내 메인 포스터 · CJ ENM (연합뉴스)",
+    "source": "https://v.daum.net/v/BNc6JWIkXx",
+    "fit": "contain"
+  },
+  "t_bts": {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e0/a2/b4/e0a2b443-7969-b57a-a591-cb6172c10aa7/198704943959_Cover.jpg/600x600bb.jpg",
+    "credit": "앨범 커버 · BIGHIT MUSIC (Apple Music)",
+    "source": "https://music.apple.com/us/album/swim/1868481904",
+    "fit": "contain"
+  },
+  "t_lovattack": {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/43/0b/4c/430b4c8e-3cb8-da27-648f-435ec3b391a6/8804775334160.jpg/600x600bb.jpg",
+    "credit": "앨범 커버 'SCENEDROME' · 더뮤즈엔터테인먼트 (Apple Music)",
+    "source": "https://music.apple.com/us/album/love-attack/1764485168",
+    "fit": "contain"
+  },
+  "t_cortis": {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9b/5f/47/9b5f4711-dc78-2dea-6721-d06709ea5121/198704992810_Cover.jpg/600x600bb.jpg",
+    "credit": "앨범 커버 'GREENGREEN' · BIGHIT MUSIC (Apple Music)",
+    "source": "https://music.apple.com/us/album/redred/1887671065",
+    "fit": "contain"
+  },
+  "t_hanroro": {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c2/ef/87/c2ef8779-f3bb-5a1c-ef6f-c27185e62446/8809936067307.jpg/600x600bb.jpg",
+    "credit": "앨범 커버 '이상비행' · 한로로 (Apple Music)",
+    "source": "https://music.apple.com/us/album/landing-in-love/1703196819",
+    "fit": "contain"
+  },
+  "t_pdrn": {
+    "url": "https://dr9wvh6oz7mzp.cloudfront.net/i/a1073930cc8ecda106b134b78f122f23_ra,w403,h806_pa,w403,h806.jpg",
+    "credit": "메디큐브 PDRN 핑크 히알루론산 크림 · medicube",
+    "source": "https://well.ca/products/medicube-pdrn-pink-hyaluronic_360262.html",
+    "fit": "contain"
+  },
+  "t_dujjonku": {
+    "url": "https://img1.newsis.com/2026/02/13/NISI20260213_0002064112_web.jpg",
+    "credit": "사진 · 뉴시스",
+    "source": "https://www.newsis.com/view/NISX20260213_0003515572"
+  },
+  "t_bomdong": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Bomdong_cabbage.jpg",
+    "credit": "사진: Wikimedia Commons / semizzang (CC BY 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Bomdong_cabbage.jpg"
+  },
+  "t_butterddeok": {
+    "url": "https://cdnweb01.wikitree.co.kr/webdata/editor/202603/11/202603111158588130.jpg",
+    "credit": "사진 · 위키트리",
+    "source": "https://www.wikitree.co.kr/articles/1123939"
+  },
+  "t_yangzhi": {
+    "url": "https://img.hankyung.com/photo/202607/01.45133287.1.jpg",
+    "credit": "세븐일레븐 '떠먹는 양쯔깐루' · 한국경제",
+    "source": "https://www.hankyung.com/article/202607243837g"
+  },
+  "t_minumsa": {
+    "url": "https://economist.co.kr/data/ecn/image/2026/08/27/ecn20260827000009.800x.0.jpg",
+    "credit": "제품 사진 · GS25 (이코노미스트)",
+    "source": "https://economist.co.kr/article/view/ecn202608270004",
+    "fit": "contain"
+  },
+  "t_ddalkkak": {
+    "url": "https://cdn.careet.net/FileData/Picture/202610/33ac5525-fd8f-4895-9db5-a687d1aaa5ce_770x426.png",
+    "credit": "이미지: 캐릿(Careet) 2026 밈 총정리",
+    "source": "https://www.careet.net/2017"
+  },
+  "t_neukgu": {
+    "url": "https://img.khan.co.kr/news/2026/04/29/news-p.v1.20260417.74d10ecd69364cd4adb764297c9e5f03_P1.png",
+    "credit": "늑구 · 경향신문",
+    "source": "https://www.khan.co.kr/article/202604291705001/"
+  },
+  "t_sixseven": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Special_6-7_chicken_nuggets_at_McDonald%27s.jpg/960px-Special_6-7_chicken_nuggets_at_McDonald%27s.jpg",
+    "credit": "맥도날드 '6-7' 너겟 · Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Special_6-7_chicken_nuggets_at_McDonald%27s.jpg"
+  },
+  "t_worldcup": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/thumb/1/17/2026_FIFA_World_Cup_emblem.svg/500px-2026_FIFA_World_Cup_emblem.svg.png",
+    "credit": "공식 엠블럼 · FIFA",
+    "source": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup",
+    "fit": "contain"
+  },
+  "t_kbo": {
+    "url": "https://thumb.mt.co.kr/21/2026/10/2026100518011270690_1.jpg",
+    "credit": "잠실구장 만원 관중 · 스타뉴스",
+    "source": "https://www.mt.co.kr/sports/2026/10/06/2026100518011270690"
+  },
+  "t_gemini": {
+    "url": "https://lh3.googleusercontent.com/1E500rkSh8Gqkz2l12tkrKkMgsDmbQot0h3afeiRukXNficphb2zEE8o6J3dSKkiDGOOCcQ8WtRYzEYudgiYK9FkoQeYg_SP92-C=e365-pa-nu-w1200-rj",
+    "credit": "Gemini 로고 · Google",
+    "source": "https://gemini.google/overview/image-generation/",
+    "fit": "contain"
+  },
+  "t_vibecoding": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Noun-vibe-coding-8299598.svg/960px-Noun-vibe-coding-8299598.svg.png",
+    "credit": "사진: Wikimedia Commons / Studio Danro / Noun Project (CC BY 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Noun-vibe-coding-8299598.svg"
+  },
+  "t_gta6": {
+    "url": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg",
+    "credit": "공식 키 아트 · Rockstar Games",
+    "source": "https://www.rockstargames.com/VI"
+  },
+  "t_hyrox": {
+    "url": "https://wimg.heraldcorp.com/news/cms/2026/11/10/news-p.v1.20261110.d9e3693b846f467bb56f7cab4e279ab5_P1.jpg",
+    "credit": "하이록스 코리아 경기 · Hyrox Korea (코리아헤럴드)",
+    "source": "https://www.koreaherald.com/article/10932253"
+  },
+  "t_shanghai": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Sunset_at_the_Bund%2C_Shanghai_2019.jpg/960px-Sunset_at_the_Bund%2C_Shanghai_2019.jpg",
+    "credit": "사진: Wikimedia Commons / David Zhang from Canada (CC BY-SA 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Sunset_at_the_Bund,_Shanghai_2019.jpg"
+  },
+  "t_wakppu": {
+    "url": "https://t1.daumcdn.net/news/202607/15/JTBC/20260715200543209zpkr.jpg",
+    "credit": "왁뿌볼 · JTBC",
+    "source": "https://v.daum.net/v/8fDi1tZvUp"
+  },
+  "t_sauna": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Finnish_Sauna_-_Benches_-_panoramio.jpg/960px-Finnish_Sauna_-_Benches_-_panoramio.jpg",
+    "credit": "사진: Wikimedia Commons / Arto J (CC BY-SA 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Finnish_Sauna_-_Benches_-_panoramio.jpg"
+  },
+  "t_daiso": {
+    "url": "https://img.news-wa.com//img/upload/2026/09/07/NWC_20260907133710.png",
+    "credit": "VT 피디알엔 광채 토너(다이소) 제품 사진 · VT코스메틱 / 뉴스와",
+    "source": "https://news-wa.com/article/life/lifeinfo/2026/09/05/20260905500022",
+    "fit": "contain"
+  },
+  "t_fur": {
+    "url": "https://image.fnnews.com/resource/media/image/2026/11/19/202611191845199593_e.jpg",
+    "credit": "퍼 재킷 룩 · 파이낸셜뉴스",
+    "source": "https://www.fnnews.com/news/202611191845139696",
+    "fit": "contain"
+  },
+  "t_lightpad": {
+    "url": "https://kream-phinf.pstatic.net/MjAyNTEwMjBfMTQz/MDAxNzYwOTMwMDEwNTYw.zOJZTwF0TRSTSt038d-GVpNeItndfT0_Dl7pJjjZLAwg.5visrD9Z-yKQhfQFP5l9al-lCDIu512AEma1HG8-OKog.PNG/a_7309ae276f704732a1551f40cc8cb288.png",
+    "credit": "스파오 씬라이트 후드 재킷 · SPAO (KREAM)",
+    "source": "https://kream.co.kr/products/640693",
+    "fit": "contain"
+  }
+}

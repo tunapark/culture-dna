@@ -1,0 +1,26 @@
+{
+  "limits": { "summary": 3, "distribution": 1, "contrast": 3 },
+  "phrases": [
+    { "id": "g_small", "section": "summary", "priority": 100, "group": "size", "when": { "m": "small", "op": "==", "v": 1 }, "text": "아직 {n}명이라 통계라고 부르기엔 수줍은 규모예요. 3명 이상 모이면 본격 분석이 열려요." },
+    { "id": "g_dist_conc", "section": "distribution", "priority": 50, "group": "dist", "when": { "m": "distribution", "op": "==", "v": "concentrated" }, "text": "이 방의 {pct:topTypeShare}가 같은 유형이에요. 다양성보다 결속력의 방. 회식 메뉴 정하기가 아주 쉬울 거예요." },
+    { "id": "g_dist_clus", "section": "distribution", "priority": 45, "group": "dist", "when": { "m": "distribution", "op": "==", "v": "clustered" }, "text": "{n}명이 {distinct}개 유형에 모여 있어요. 몇 개의 뚜렷한 부족이 공존하는 방이에요." },
+    { "id": "g_dist_div", "section": "distribution", "priority": 40, "group": "dist", "when": { "m": "distribution", "op": "==", "v": "diverse" }, "text": "{n}명이 무려 {distinct}개 유형으로 흩어졌어요. 같은 방, 진짜로 다른 세계들." },
+    { "id": "g_dist_tiny", "section": "distribution", "priority": 30, "group": "dist", "when": { "m": "distribution", "op": "==", "v": "tiny" }, "text": "소수 정예의 방. 유형 분포보다 한 사람 한 사람의 표지가 더 중요해요." },
+    { "id": "g_aw_hi", "section": "summary", "priority": 40, "group": "aw", "when": { "all": [{ "m": "awAvg", "op": ">=", "v": 0.6 }, { "m": "small", "op": "==", "v": 0 }] }, "text": "평균 문화 레이더 수신율 {pct:awAvg}. 이 방에서 유행을 모르는 척하기는 거의 불가능해요." },
+    { "id": "g_aw_lo", "section": "summary", "priority": 38, "group": "aw", "when": { "all": [{ "m": "awAvg", "op": "<", "v": 0.4 }, { "m": "small", "op": "==", "v": 0 }] }, "text": "평균 문화 레이더 수신율 {pct:awAvg}. 세상이 시끄러워도 이 방은 자기 페이스를 지켰어요." },
+    { "id": "g_aw_mid", "section": "summary", "priority": 20, "group": "aw", "when": { "m": "small", "op": "==", "v": 0 }, "text": "평균 문화 레이더 수신율 {pct:awAvg}, 직접 경험률 {pct:exAvg}. 아는 것과 해 본 것 사이에 적당한 거리가 있는 방." },
+    { "id": "g_dom", "section": "summary", "priority": 35, "group": "dom", "when": { "all": [{ "m": "awTopDomain", "op": "!=", "v": "" }, { "m": "small", "op": "==", "v": 0 }] }, "text": "이 방이 가장 잘 아는 분야는 {label:awTopDomain}, 가장 낯선 분야는 {label:awLowDomain}." },
+    { "id": "g_ex_dom", "section": "summary", "priority": 30, "group": "exdom", "when": { "all": [{ "m": "exTopDomain", "op": "!=", "v": "" }, { "m": "small", "op": "==", "v": 0 }] }, "text": "직접 몸으로 겪은 건 {label:exTopDomain} 분야가 가장 많았어요." },
+    { "id": "g_polar", "section": "contrast", "priority": 50, "group": "polar", "when": { "m": "polarTitle", "op": "!=", "v": "" }, "text": "최대 격전지는 ‘{polarTitle}’. 오늘 점심 토론 주제로 추천해요." },
+    { "id": "g_gap", "section": "contrast", "priority": 45, "group": "gap", "when": { "m": "gapTitle", "op": "!=", "v": "" }, "text": "‘{gapTitle}’은(는) 다들 알지만 해 본 사람은 적어요. 인지율과 경험률 차이 {pct:gapPct}p." },
+    { "id": "g_loved", "section": "contrast", "priority": 40, "group": "loved", "when": { "m": "lovedTitle", "op": "!=", "v": "" }, "text": "의외의 대통합: 아는 사람 중 {pct:lovedPct}가 ‘{lovedTitle}’을(를) 좋아했어요." },
+    { "id": "g_rare", "section": "contrast", "priority": 35, "group": "rare", "when": { "m": "rareCount", "op": ">=", "v": 2 }, "text": "방 안에서 딱 한 명만 좋아한 ‘외로운 취향’이 {rareCount}개 발견됐어요(공개 동의자 기준)." }
+  ],
+  "cities": [
+    { "when": { "all": [{ "m": "axis.act", "op": ">=", "v": 55 }, { "m": "axis.path", "op": ">=", "v": 55 }] }, "name": "24시간 축제 도시 ‘페스티벌시티’", "desc": "광장마다 오픈런 줄이 있고, 시민 대부분이 이미 다녀왔어요. 이 도시의 교통 체증은 웨이팅 줄이에요." },
+    { "when": { "all": [{ "m": "axis.act", "op": ">=", "v": 55 }, { "m": "axis.path", "op": "<", "v": 55 }] }, "name": "골목 탐험 특구 ‘뒷골목시’", "desc": "지도에 없는 가게가 지도에 있는 가게보다 많은 도시. 시민들이 서로의 아지트를 비밀리에 교환해요." },
+    { "when": { "all": [{ "m": "axis.act", "op": "<", "v": 55 }, { "m": "axis.vibe", "op": "<", "v": 50 }] }, "name": "평론가 자치구 ‘별점반개시’", "desc": "모든 시민이 관람석에 앉아 냉정한 관전평을 남기는 도시. 칭찬 한 줄이 이 도시의 화폐예요." },
+    { "when": { "all": [{ "m": "axis.act", "op": "<", "v": 55 }, { "m": "axis.range", "op": ">=", "v": 50 }] }, "name": "알고리즘 항구 ‘스크롤포트’", "desc": "세상의 모든 화제가 화면으로 입항하는 항구 도시. 시민들은 직접 가지 않아도 모든 걸 알고 있어요." },
+    { "when": {}, "name": "취향 연방 ‘한우물 군도’", "desc": "작은 섬마다 각자의 깊은 우물이 있는 군도. 섬끼리는 멀지만, 다리 하나만 놓으면 대화가 끝나지 않아요." }
+  ]
+}
